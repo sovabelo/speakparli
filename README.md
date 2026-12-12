@@ -12,19 +12,23 @@ A modern language learning platform designed to make vocabulary learning smarter
 
 ---
 
-## 📥 Downloads
+## 📥 SpeakParli Desktop 0.3.0
 
-**Current desktop release: 0.2.0 (Windows x64).**
+**[Download for Windows x64](https://github.com/sovabelo/speakparli/releases/download/v0.3.0/SpeakParli-Desktop-0.3.0-x64.exe)** · [What's new / Что нового](https://github.com/sovabelo/speakparli/releases/tag/v0.3.0) · [SHA-256](https://github.com/sovabelo/speakparli/releases/download/v0.3.0/SHA256SUMS.txt)
 
-- [Setup installer (.exe)](https://github.com/sovabelo/speakparli/releases/download/v0.2.0/SpeakParli-Desktop_0.2.0_x64-setup.exe) - recommended for most users.
-- [MSI installer](https://github.com/sovabelo/speakparli/releases/download/v0.2.0/SpeakParli-Desktop_0.2.0_x64_en-US.msi) - alternative Windows installer.
-- [Standalone application (.exe)](https://github.com/sovabelo/speakparli/releases/download/v0.2.0/speakparli-desktop.exe) - run without installation.
+| Windows x64 | Choose this if… |
+| :--- | :--- |
+| **[Download Setup (.exe)](https://github.com/sovabelo/speakparli/releases/download/v0.3.0/SpeakParli-Desktop-0.3.0-x64.exe)** | You are installing SpeakParli for the first time or updating an EXE installation. |
+| [Windows Installer (.msi)](https://github.com/sovabelo/speakparli/releases/download/v0.3.0/SpeakParli-Desktop-0.3.0-x64.msi) | You already use the MSI version or need an MSI package. |
+| [Portable (.exe)](https://github.com/sovabelo/speakparli/releases/download/v0.3.0/speakparli-desktop.exe) | You want to run the app without installing it. Update this edition manually. |
 
-The standalone application is also available as `speakparli-desktop.exe` in the repository root. It stores words and settings in the Windows user profile, just like the installed application.
+**Already using 0.2.0 or earlier?** Close the app and run the same installer type over your current version. Starting with 0.3.0, installed editions can receive signed updates directly in SpeakParli.
+
+**Переход с 0.2.0 и более ранних версий.** Закройте приложение и установите 0.3.0 поверх прежней версии. Выберите тот же тип установщика. Если устанавливаете впервые, выберите **Setup (.exe)**.
+
+The standalone application is also available as [speakparli-desktop.exe](speakparli-desktop.exe) in the repository root. It stores words and settings in the Windows user profile, just like the installed application.
 
 Words and saved local decks remain available offline and after signing out. Sign back in to the same account to synchronize your changes.
-
-[Release notes for 0.2.0](https://github.com/sovabelo/speakparli/releases/tag/v0.2.0).
 
 Android is in development; mobile downloads will be added when available.
 
